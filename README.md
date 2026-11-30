@@ -6,7 +6,7 @@
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed_Kotb-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-kotb-ak349/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed_Kotb-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmedkotb349)
 [![Email](https://img.shields.io/badge/Gmail-akotb4749@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akotb4749@gmail.com)
 [![Facebook](https://img.shields.io/badge/Facebook-Ahmed_Kotb-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/share/1AjETERK6d/?mibextid=wwXIfr)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B201202722191-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/+201202722191)
@@ -31,14 +31,14 @@ const ahmed = {
   status:      "Seeking Internship · Open to Freelance Work",
 
   languages:   ["C", "Java", "JavaScript", "Python", "PHP", "Kotlin", "SQL", "Assembly (MARIE)"],
-  frontend:    ["HTML5", "CSS3", "React", "JavaFX", "Bootstrap", "TypeScript", "Angular"],
+  frontend:    ["HTML5", "CSS3", "JavaScript (ES6+)", "React", "JavaFX", "Bootstrap", "TypeScript", "Angular"],
   backend:     ["Node.js", "Express", "PHP", "MongoDB"],
   databases:   ["MySQL", "Oracle SQL"],
   os:          ["Linux", "Kali Linux", "Ubuntu"],
   security:    ["Web App Security Assessment", "OWASP Top 10", "Burp Suite", "Nessus", "OpenVAS", "Wireshark"],
 
-  certifications: ["AWS AI Practitioner", "AI & Prompt Engineering Scholarship (ICTHub)", "NTI AI Ambassadors", "NTI Penetration Testing & Application Security"],
-  currentlyLearning: ["Advanced React (Redux, Testing)", "Docker & Cloud"],
+  certifications: ["AWS AI Practitioner", "AI & Prompt Engineering Scholarship (ICTHub)", "AI Ambassadors Program (NTI)", "Cybersecurity Academy — Penetration Testing & Application Security (NTI)", "Web Development using Angular (ITI)"],
+  currentlyLearning: ["NTI Web Developer (NTI Creativa)", "Advanced React (Redux, Testing)", "Docker & Cloud"],
   funFact:     "I write code in Arabic and English — my bugs are bilingual too 😄"
 };
 ```
@@ -111,6 +111,8 @@ const ahmed = {
 ![Generative AI](https://img.shields.io/badge/Generative_AI-8b5cf6?style=for-the-badge&logo=openai&logoColor=white)
 ![NLP](https://img.shields.io/badge/NLP-06b6d4?style=for-the-badge&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![AI Agents](https://img.shields.io/badge/AI_Agents-0ea5e9?style=for-the-badge&logoColor=white)
+![Workflow Automation](https://img.shields.io/badge/Workflow_Automation-f97316?style=for-the-badge&logoColor=white)
 
 ---
 
@@ -120,9 +122,11 @@ const ahmed = {
 |---|---|---|
 | ☁️ **AWS AI Practitioner** | Udacity | ✅ Certified — [Verify](https://www.udacity.com/certificate/e/2f9f278a-3b6a-11f1-b7b7-27ea7002c679) |
 | 🎓 **AI & Prompt Engineering Scholarship** | ICTHub Egypt | ✅ Certified, May 8, 2026 — [View](https://ahmedkotb349.github.io/ICTHUB.pdf) |
-| 🧠 **NTI AI Ambassadors** | National Telecommunication Institute | ✅ Certified, Sep 5, 2026 — [View](https://ahmedkotb349.github.io/NTI_Ambassadors.pdf) |
-| 🛡️ **Penetration Testing & Application Security** | National Telecommunication Institute | ✅ Certified, Sep 22, 2026 — [View](https://ahmedkotb349.github.io/NTI_PeneTest.pdf) |
-| 🅰️ **Angular Development** | Information Technology Institute | ✅ Completed (certificate pending) |
+| 🧠 **Artificial Intelligence Ambassadors Program** | National Telecommunication Institute | ✅ Certified, Sep 5, 2026 — [View](https://ahmedkotb349.github.io/NTI_Ambassadors.pdf) |
+| 🛡️ **Cybersecurity Academy (Undergraduate Level) 2026 — Penetration Testing & Application Security** | National Telecommunication Institute | ✅ Certified, Sep 22, 2026 — [View](https://ahmedkotb349.github.io/NTI_PeneTest.pdf) |
+| 🅰️ **Web Development using Angular** (144 hrs) | Information Technology Institute | ✅ Certified, Aug 15 – Sep 7, 2026 — [View](https://ahmedkotb349.github.io/ITI_Angular.pdf) |
+| 💻 **NextGen Front End Development** | NextGen Institute | ✅ Completed (certificate pending) |
+| 🌐 **NTI Web Developer** | NTI Creativa | 🔄 In progress — ends Jan 2027 |
 
 ---
 
@@ -155,9 +159,8 @@ const ahmed = {
 
 | Project | Description | Stack |
 |---------|-------------|-------|
-| ♛ **[4-Queens Problem](https://github.com/AhmedKotb349/4-queens-dfs)** | Solved using recursive Depth First Search — chessboard plots, heatmaps, scatter plots | `Python` `NumPy` `Matplotlib` |
-| 🔵 **[K-Means Clustering](https://github.com/AhmedKotb349/kmeans-clustering)** | Unsupervised ML implemented from scratch — visualized cluster formation across iterations | `Python` `Pandas` `Matplotlib` |
-| 📖 **[ParrotBooks](https://github.com/AhmedKotb349/ParrotBooks)** | Full SRS/requirements-engineering deliverable plus a React frontend and a JavaFX client (CSE3101, AASTMT) | `React` `JavaFX` `SRS` |
+| ♛ **[4-Queens Problem](https://github.com/AhmedKotb349/ai-projects)** | Solved using recursive Depth First Search with backtracking — about 17 visualizations (chessboards, heatmaps, scatter plots) | `Python` `NumPy` `Matplotlib` |
+| 🛰️ **[K-Means Satellite Image Segmentation](https://github.com/AhmedKotb349/ai-projects)** | K-Means (K-Means++ init, built with NumPy) segmenting 5 satellite images into water / vegetation / desert regions for k = 2–5 with Euclidean and Manhattan distance | `Python` `NumPy` `Matplotlib` |
 
 ---
 
@@ -175,7 +178,7 @@ const ahmed = {
 
 | Project | Description |
 |---------|-------------|
-| 📊 **[Sales Analytics System](https://github.com/AhmedKotb349/sales-system-c)** | Multi-branch annual sales system — 2 versions (arrays & structs). Features: totals, % share per branch, peak month, bubble sort by branch/month |
+| 📊 **[Sales Analytics System](https://github.com/AhmedKotb349/sales-analytics-c)** | Multi-branch annual sales system — 2 versions (arrays & structs). Features: totals, % share per branch, peak month, bubble sort by branch/month |
 
 ---
 
@@ -191,7 +194,7 @@ const ahmed = {
 
 | Project | Description |
 |---------|-------------|
-| 🔌 **[Assembly MARIE — 4-bit ALU](https://github.com/AhmedKotb349/assembly-marie)** | 13 MARIE assembly programs + [4-bit ALU on CircuitVerse](https://circuitverse.org/simulator/edit/alu-4bit-fd0c795a-4a90-9adc-f74e99b1f78a) |
+| 🔌 **[Assembly MARIE — 4-bit ALU](https://github.com/AhmedKotb349/assembly-marie)** | 13 MARIE assembly programs + [4-bit ALU on CircuitVerse](https://circuitverse.org/simulator/edit/alu-4bit-fd0c795a-493c-4a90-9adc-f74e99b1f78a) |
 | 🌐 **[Network Design](https://github.com/AhmedKotb349/network-design)** | Enterprise network topology built in Cisco Packet Tracer — routing, subnetting, full configuration |
 
 ---
@@ -200,7 +203,8 @@ const ahmed = {
 
 | Project | Description |
 |---------|-------------|
-| 📐 **[UML Portfolio](https://github.com/AhmedKotb349/uml-portfolio)** | Use Case, Class, Sequence, Activity, State Chart, ERD diagrams plus 10 GoF design-pattern diagrams across 3 systems |
+| 📖 **[ParrotBooks](https://github.com/AhmedKotb349/ParrotBooks)** | Sales Order & Ledger System case study (CSE3101): Vision & Scope, SRS and UML diagrams, plus React and JavaFX client prototypes — [live demo](https://parrot-books.vercel.app/) |
+| 📐 **[UML Portfolio](https://github.com/AhmedKotb349/uml-portfolio)** | UML and design diagrams from my projects — DigitalStream LTD, ParrotBooks, e-commerce ERD and Kotb Chat — plus 10 GoF design-pattern diagrams (Mermaid) for DentalShark |
 | 🧪 **[Software Testing](https://github.com/AhmedKotb349/software-testing)** | 35 structured test cases + 25 bug reports from exploratory testing on AcademyBugs.com |
 | 📋 **[Project Management](https://github.com/AhmedKotb349/project-management)** | Full PMBOK lifecycle deliverable — charter, WBS, stakeholder register, MS Project schedule, risk management |
 
@@ -274,6 +278,7 @@ Open for freelance work, backed by the projects above:
 ## 🌱 Currently Learning
 
 ```
+🌐 NTI Web Developer — NTI Creativa (ends Jan 2027)
 ⚛️  Advanced React — Redux, Testing, Performance Optimization
 🐳 Docker & DevOps Fundamentals
 ☁️  Cloud Computing Basics
@@ -286,7 +291,7 @@ Open for freelance work, backed by the projects above:
 
 *"Good code is its own best documentation."*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ahmed-kotb-ak349/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ahmedkotb349)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/+201202722191)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akotb4749@gmail.com)
 
