@@ -214,7 +214,7 @@ const ahmed = {
 
 Open for freelance work, backed by the projects above:
 
-[![Kafeel](https://img.shields.io/badge/Kafeel-Security_Assessment-e8a33d?style=for-the-badge)](https://kafiil.com/service/232389)
+[![Kafiil](https://img.shields.io/badge/Kafiil-Security_Assessment-e8a33d?style=for-the-badge)](https://kafiil.com/service/232389)
 [![Nafezly](https://img.shields.io/badge/Nafezly-Landing_Page_Build-2fd6a7?style=for-the-badge)](https://nafezly.com/service/86050)
 
 ---
@@ -295,6 +295,6 @@ Open for freelance work, backed by the projects above:
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/+201202722191)
 [![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akotb4749@gmail.com)
 
-*Made with ❤️ from Alexandria, Egypt 🇪🇬 · AASTMT · 232000349*
+*Made with ❤️ from Alexandria, Egypt 🇪🇬 · AASTMT*
 
 </div>
